@@ -1,0 +1,27 @@
+# Core language & utilities
+python-dateutil==2.9.0.post0
+numpy==1.26.4
+
+# Computer Vision
+opencv-python==4.9.0.80
+
+# Deep Learning Framework
+
+
+# YOLO (Ultralytics)
+ultralytics==8.1.0
+
+# Tracking
+deep-sort-realtime==1.3.2
+# OR (if using ByteTrack instead of DeepSORT)
+# yolox==0.3.0
+
+# Data handling & utilities
+scipy==1.11.4
+filterpy==1.4.5
+
+# Visualization (optional but useful)
+matplotlib==3.8.2
+
+# Logging & alerts (optional)
+playsound==1.3.0
